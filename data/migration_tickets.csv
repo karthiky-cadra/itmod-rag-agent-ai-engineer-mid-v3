@@ -1,0 +1,361 @@
+ticket_id,asset_ref,title,ticket_type,priority,status,assignee,last_updated
+TCK-10001,AST-1104,Dependent database HR-PAY-DB-01 not scheduled in any wave,Blocker,P1,Open,li.okafor@client.example,2026-11-18
+TCK-10002,HR-PAY-APP-01,Payroll vendor interface certificate expires mid-wave,Blocker,P1,open,zoe.chen@client.example,2026-11-20
+TCK-10003,AST-1129,UAT sign-off pending from HR business owner,BLOCKER,P2,Open,alex.khan@client.example,2026-11-21
+TCK-10004,hr-pay-app-01,Service account password rotation for payroll batch,Blocker,P2,Resolved,jordan.patel@client.example,2026-11-02
+TCK-10005,HR-PAY-WEB-01,Update payroll user guide links,Task,P4,Open,zoe.ito@client.example,2026-11-12
+TCK-10006,FIN-DB-02,Storage replication lag on FIN-DB-02,Issue,P2,Open,aisha.ito@client.example,2026-11-19
+TCK-10007,PRT-SRV-03,Queue export for PRT-SRV-03,Task,P4,Closed,ken.murphy@client.example,2026-10-30
+TCK-10008,AST-1028,TLS certificate renewal for CRM-APP-13,Issue,P3,Closed,maria.chen@client.example,2026-10-14
+TCK-10021,CRM-APP-06,Service account review for CRM-APP-06,Task,P2,IN PROGRESS,aisha.khan@client.example,2026-10-01
+TCK-10009,AST-1140,Service account review for BI-APP-08,Blocker,P2,Open,aisha.okafor@client.example,2026-10-04
+TCK-10010,AST-1176,Mailbox move batch stalled for SPO-SITE-01,Issue,P2,open,ken.okafor@client.example,2026-10-10
+TCK-10011,AST-1137,Service account review for BI-APP-02,Blocker,P1,Closed,alex.ito@client.example,"Oct 4, 2026"
+TCK-10012,AST-1109,Queue export for PRT-SRV-17,Issue,P4,CLOSED,aisha.nguyen@client.example,08/10/2026
+TCK-10013,DMS-APP-11,Firewall rule request for DMS-APP-11,Task,P3,Resolved,jordan.khan@client.example,2026-11-22
+TCK-10014,prt-srv-05,Queue export for PRT-SRV-05,Task,P4,Closed,ken.ito@client.example,2026-11-03
+TCK-10015,AST-1124,Backup job failing before cutover for CRM-DB-02,issue,P2,Closed,alex.ito@client.example,2026-10-06
+TCK-10016,AST-1171,Agent install failed on PROC-APP-01,Issue,P2,In Progress,li.khan@client.example,2026-11-08
+TCK-10017,AST-1123,Storage IOPS baseline needed for FIN-DB-01,Blocker,P1,Closed,maria.okafor@client.example,2026-11-05
+TCK-10018,AST-1050,Load balancer pool update for FIN-APP-01,Blocker,P1,Closed,ken.chen@client.example,2026-11-06
+TCK-10019,AST-1133,Firewall rule request for PROC-APP-08,risk,P4,Closed,tom.chen@client.example,2026-10-23
+TCK-10020,AST-1165,Retention label mapping for SPO-SITE-08,Issue,P4,Closed,sam.okafor@client.example,2026-10-12
+TCK-10001,AST-1104,Dependent database HR-PAY-DB-01 not scheduled in any wave,blocker,P1,OPEN,li.okafor@client.example,2026-11-11
+TCK-10021,AST-1173,Service account review for CRM-APP-06,Task,P2,In Progress,aisha.khan@client.example,2026-11-21
+TCK-10022,AST-1047,Agent install failed on FIN-APP-04,Task,P4,Open,maria.ito@client.example,2026-10-25
+TCK-10023,AST-1157,Smoke test script missing for DMS-APP-20,Risk,P2,Closed,ken.garcia@client.example,2026-11-18
+TCK-10024,AST-1146,Storage IOPS baseline needed for FIN-DB-02,Task,P4,Resolved,li.nguyen@client.example,2026-10-03
+TCK-10025,AST-1067,Long path names blocking copy on FS-MEL-07,Task,P2,Closed,tom.nguyen@client.example,2026-11-06
+TCK-10026,AST-1101,Service account review for DMS-APP-19,Issue,P3,CLOSED,maria.brown@client.example,2026-11-04
+TCK-10027,CRM-APP-08,Service account review for CRM-APP-08,Blocker,P2,Resolved,zoe.chen@client.example,"Nov 7, 2026"
+TCK-10028,AST-1026,Service account review for PROC-APP-02,Issue,P2,Closed,priya.nguyen@client.example,2026-11-13
+TCK-10029,AST-1052,Smoke test script missing for FIN-APP-12,Issue,P2,resolved,li.garcia@client.example,2026-11-09
+TCK-10030,AST-1048,Load balancer pool update for CRM-APP-04,blocker,P2,Closed,aisha.khan@client.example,2026-10-25
+TCK-10031,AST-1051,Firewall rule request for IDM-APP-01,Task,P3,Open,sam.smith@client.example,"Oct 28, 2026"
+TCK-10032,DMS-APP-04,Load balancer pool update for DMS-APP-04,Issue,P2,Resolved,li.smith@client.example,2026-10-17
+TCK-10033,FIN-APP-13,Firewall rule request for FIN-APP-13,Issue,P2,Closed,tom.garcia@client.example,2026-10-14
+TCK-10034,AST-1090,Firewall rule request for BI-APP-03,Task,P4,In Progress,jordan.brown@client.example,2026-10-19
+TCK-10035,AST-1101,Service account review for DMS-APP-19,issue,P2,resolved,aisha.nguyen@client.example,2026-11-14
+TCK-10036,CRM-APP-12,Firewall rule request for CRM-APP-12,task,P3,CLOSED,zoe.ito@client.example,2026-11-21
+TCK-10037,AST-1038,Agent install failed on IDM-APP-16,Task,P4,In Progress,zoe.khan@client.example,2026-10-10
+TCK-10038,AST-1174,Agent install failed on DMS-APP-16,Task,P2,Resolved,li.garcia@client.example,2026-10-19
+TCK-10039,AST-1173,Smoke test script missing for CRM-APP-06,Task,P3,In Progress,li.brown@client.example,2026-10-07
+TCK-10040,AST-1097,Robocopy delta sync errors on FS-MEL-01,Risk,P4,Closed,jordan.okafor@client.example,2026-10-27
+TCK-10041,AST-1048,Load balancer pool update for CRM-APP-04,Risk,P2,In Progress,li.khan@client.example,2026-11-22
+TCK-10042,IDM-APP-11,Agent install failed on IDM-APP-11,blocker,P1,OPEN,li.khan@client.example,2026-11-07
+TCK-10043,CRM-APP-06,Load balancer pool update for CRM-APP-06,Task,P4,Open,tom.brown@client.example,2026-11-12
+TCK-10044,DMS-APP-07,Smoke test script missing for DMS-APP-07,Issue,P3,Resolved,alex.patel@client.example,2026-11-01
+TCK-10045,AST-1107,Backup job failing before cutover for CRM-DB-03,Issue,P3,In Progress,li.smith@client.example,2026-10-19
+TCK-10046,AST-1161,Service account review for DMS-APP-08,Task,P4,In Progress,sam.nguyen@client.example,2026-10-24
+TCK-10047,PROC-APP-07,Smoke test script missing for PROC-APP-07,Blocker,P2,Resolved,tom.khan@client.example,2026-10-25
+TCK-10048,AST-1074,Long path names blocking copy on FS-MEL-02,Task,P3,Open,tom.ito@client.example,2026-10-07
+TCK-10049,AST-1033,Smoke test script missing for DMS-APP-11,task,P3,Open,aisha.murphy@client.example,2026-10-13
+TCK-10050,FIN-APP-09,Smoke test script missing for FIN-APP-09,risk,P2,Resolved,aisha.garcia@client.example,2026-11-11
+TCK-10051,FIN-DB-07,Linked server inventory for FIN-DB-07,Task,P4,Resolved,alex.okafor@client.example,2026-11-18
+TCK-10052,AST-1103,Queue export for PRT-SRV-06,Task,P4,OPEN,aisha.chen@client.example,2026-10-11
+TCK-10053,AST-1046,Driver package update for PRT-SRV-05,Task,P2,Open,alex.smith@client.example,2026-11-21
+TCK-10054,FIN-DB-04,Linked server inventory for FIN-DB-04,Task,P3,closed,ken.khan@client.example,2026-10-21
+TCK-10055,AST-1066,Queue export for PRT-SRV-18,Blocker,P2,In Progress,alex.brown@client.example,2026-11-09
+TCK-10056,AST-1051,Load balancer pool update for IDM-APP-01,Task,P4,Closed,priya.chen@client.example,2026-11-28
+TCK-10038,AST-1174,Agent install failed on DMS-APP-16,Task,P2,RESOLVED,li.garcia@client.example,2026-10-01
+TCK-10057,AST-1163,Collation check for FIN-DB-17,Issue,P3,Closed,sam.brown@client.example,2026-11-12
+TCK-10058,AST-1091,Robocopy delta sync errors on FS-MEL-06,Task,P2,Open,li.chen@client.example,2026-11-16
+TCK-10059,AST-1098,Service account review for PROC-APP-07,Blocker,P2,RESOLVED,zoe.okafor@client.example,2026-10-11
+TCK-10060,AST-1044,Smoke test script missing for IDM-APP-09,Issue,P3,Closed,priya.murphy@client.example,2026-11-13
+TCK-10061,AST-1153,Backup job failing before cutover for FIN-DB-08,Task,P3,closed,li.garcia@client.example,2026-10-11
+TCK-10062,IDM-APP-11,Agent install failed on IDM-APP-11,Risk,P3,OPEN,ken.okafor@client.example,2026-11-26
+TCK-10063,AST-1015,Linked server inventory for FIN-DB-14,task,P2,Closed,zoe.brown@client.example,2026-11-27
+TCK-10064,FIN-APP-15,Service account review for FIN-APP-15,Task,P4,Resolved,alex.garcia@client.example,2026-11-06
+TCK-10065,FIN-DB-04,Linked server inventory for FIN-DB-04,task,P2,In Progress,maria.nguyen@client.example,2026-11-02
+TCK-10066,AST-1034,Mailbox move batch stalled for EXO-BATCH-09,Risk,P3,Resolved,alex.brown@client.example,2026-10-21
+TCK-10067,AST-1168,Firewall rule request for CRM-APP-10,Risk,P3,Closed,priya.nguyen@client.example,2026-10-12
+TCK-10068,CRM-APP-11,Agent install failed on CRM-APP-11,Issue,P3,RESOLVED,maria.khan@client.example,2026-10-03
+TCK-10069,EXO-BATCH-06,Mailbox move batch stalled for EXO-BATCH-06,task,P4,Open,aisha.brown@client.example,2026-10-02
+TCK-10070,AST-1118,Agent install failed on DMS-APP-01,Issue,P3,Closed,li.patel@client.example,2026-10-10
+TCK-10071,prt-srv-01,Queue export for PRT-SRV-01,Task,P4,Closed,maria.ito@client.example,2026-10-04
+TCK-10072,FS-MEL-04,Long path names blocking copy on FS-MEL-04,issue,P4,in progress,sam.nguyen@client.example,2026-11-03
+TCK-10122,IDM-APP-11,Service account review for IDM-APP-11,Task,P3,CLOSED,aisha.murphy@client.example,2026-10-01
+TCK-10073,AST-1055,Agent install failed on FIN-APP-11,Blocker,P2,Resolved,aisha.chen@client.example,2026-11-05
+TCK-10074,AST-1079,Licence assignment pending for EXO-BATCH-08,Task,P2,In Progress,maria.khan@client.example,2026-10-03
+TCK-10075,AST-1165,Mailbox move batch stalled for SPO-SITE-08,Issue,P3,In Progress,jordan.khan@client.example,2026-11-02
+TCK-10076,AST-1140,Agent install failed on BI-APP-08,Issue,P2,Resolved,tom.nguyen@client.example,2026-11-14
+TCK-10077,AST-1132,Firewall rule request for FIN-APP-06,Blocker,P2,In Progress,priya.chen@client.example,2026-11-05
+TCK-10078,AST-1114,Quota mapping for FS-MEL-03,Blocker,P1,Closed,sam.patel@client.example,2026-10-12
+TCK-10079,AST-1024,Site template mismatch for SPO-SITE-09,Issue,P3,Resolved,sam.smith@client.example,2026-11-28
+TCK-10080,IDM-APP-03,Service account review for IDM-APP-03,task,P4,Closed,tom.nguyen@client.example,2026-10-18
+TCK-10081,AST-1109,Queue export for PRT-SRV-17,Issue,P2,Closed,maria.nguyen@client.example,2026-10-07
+TCK-10082,AST-1155,Agent install failed on PROC-APP-03,Task,P4,In Progress,ken.okafor@client.example,2026-11-07
+TCK-10083,AST-1150,Agent install failed on IDM-APP-15,blocker,P1,Closed,maria.smith@client.example,2026-10-19
+TCK-10084,AST-1167,Firewall rule request for PROC-APP-10,Risk,P3,Resolved,jordan.smith@client.example,2026-10-16
+TCK-10085,BI-APP-03,Load balancer pool update for BI-APP-03,risk,P4,resolved,maria.brown@client.example,2026-11-08
+TCK-10086,AST-1108,Mailbox move batch stalled for EXO-BATCH-03,Risk,P4,Closed,maria.patel@client.example,2026-10-25
+TCK-10087,DMS-APP-01,Agent install failed on DMS-APP-01,Risk,P4,Resolved,zoe.okafor@client.example,2026-10-12
+TCK-10088,DMS-APP-14,Agent install failed on DMS-APP-14,Task,P3,Open,zoe.murphy@client.example,2026-10-02
+TCK-10089,AST-1154,Long path names blocking copy on FS-MEL-04,issue,P2,In Progress,aisha.murphy@client.example,2026-11-28
+TCK-10090,proc-app-01,Agent install failed on PROC-APP-01,Issue,P3,Open,ken.nguyen@client.example,2026-10-13
+TCK-10091,AST-1146,Linked server inventory for FIN-DB-02,Issue,P3,RESOLVED,alex.patel@client.example,2026-11-25
+TCK-10092,SPO-SITE-08,Licence assignment pending for SPO-SITE-08,BLOCKER,P2,In Progress,maria.brown@client.example,2026-10-25
+TCK-10093,PRT-SRV-02,Driver package update for PRT-SRV-02,BLOCKER,P2,Resolved,jordan.khan@client.example,2026-10-12
+TCK-10094,PROC-APP-13,Load balancer pool update for PROC-APP-13,Task,P4,resolved,jordan.garcia@client.example,2026-11-16
+TCK-10282,DMS-APP-17,Firewall rule request for DMS-APP-17,Task,P3,CLOSED,ken.ito@client.example,2026-10-01
+TCK-10095,FS-MEL-06,Share permission audit for FS-MEL-06,Issue,P2,in progress,priya.brown@client.example,2026-10-07
+TCK-10096,AST-1063,Retention label mapping for EXO-BATCH-07,Risk,P4,Resolved,ken.nguyen@client.example,2026-10-06
+TCK-10097,AST-1024,Mailbox move batch stalled for SPO-SITE-09,Issue,P3,Resolved,li.smith@client.example,2026-10-10
+TCK-10098,CRM-DB-07,Linked server inventory for CRM-DB-07,Issue,P3,Open,maria.smith@client.example,2026-10-09
+TCK-10099,DMS-APP-11,Firewall rule request for DMS-APP-11,Issue,P2,IN PROGRESS,aisha.garcia@client.example,2026-10-27
+TCK-10100,AST-1043,Smoke test script missing for FIN-APP-07,Issue,P4,OPEN,li.patel@client.example,2026-10-07
+TCK-10101,AST-1132,Firewall rule request for FIN-APP-06,Issue,P3,Resolved,maria.nguyen@client.example,2026-11-03
+TCK-10102,fin-db-14,Storage IOPS baseline needed for FIN-DB-14,Issue,P3,Closed,jordan.smith@client.example,2026-10-05
+TCK-10103,DMS-APP-23,Smoke test script missing for DMS-APP-23,Task,P2,Closed,priya.okafor@client.example,2026-11-21
+TCK-10104,AST-1165,Site template mismatch for SPO-SITE-08,Task,P4,Closed,aisha.patel@client.example,2026-10-06
+TCK-10105,EXO-BATCH-03,Retention label mapping for EXO-BATCH-03,Issue,P4,Resolved,jordan.patel@client.example,2026-10-22
+TCK-10106,CRM-DB-01,Storage IOPS baseline needed for CRM-DB-01,Issue,P3,CLOSED,sam.chen@client.example,2026-11-15
+TCK-10107,AST-1042,Service account review for IDM-APP-08,Blocker,P1,Closed,ken.okafor@client.example,2026-10-10
+TCK-10108,IDM-APP-05,Firewall rule request for IDM-APP-05,Issue,P2,Closed,priya.smith@client.example,2026-11-07
+TCK-10109,DMS-APP-08,Agent install failed on DMS-APP-08,BLOCKER,P1,Closed,maria.brown@client.example,2026-11-10
+TCK-10110,EXO-BATCH-06,Licence assignment pending for EXO-BATCH-06,Issue,P2,resolved,jordan.patel@client.example,2026-11-24
+TCK-10111,AST-1137,Agent install failed on BI-APP-02,Task,P4,Open,ken.murphy@client.example,2026-11-24
+TCK-10112,CRM-DB-03,Linked server inventory for CRM-DB-03,Issue,P3,Closed,alex.khan@client.example,2026-11-01
+TCK-10113,spo-site-08,Licence assignment pending for SPO-SITE-08,Issue,P3,in progress,li.chen@client.example,2026-10-03
+TCK-10114,AST-1163,Backup job failing before cutover for FIN-DB-17,Issue,P4,Closed,priya.garcia@client.example,2026-11-09
+TCK-10115,proc-app-09,Agent install failed on PROC-APP-09,Task,P2,In Progress,li.murphy@client.example,2026-10-27
+TCK-10116,IDM-APP-11,Load balancer pool update for IDM-APP-11,Blocker,P2,Resolved,zoe.smith@client.example,2026-11-12
+TCK-10117,AST-1123,Storage IOPS baseline needed for FIN-DB-01,Task,P4,Closed,maria.brown@client.example,2026-10-28
+TCK-10118,AST-1065,Mailbox move batch stalled for SPO-SITE-11,Risk,P3,IN PROGRESS,aisha.smith@client.example,2026-11-17
+TCK-10119,crm-db-05,Storage IOPS baseline needed for CRM-DB-05,task,P3,Closed,li.chen@client.example,2026-10-02
+TCK-10120,AST-1019,Firewall rule request for DMS-APP-10,Issue,P3,Resolved,maria.chen@client.example,2026-10-11
+TCK-10121,IDM-APP-04,Firewall rule request for IDM-APP-04,Risk,P2,resolved,aisha.patel@client.example,2026-10-06
+TCK-10122,IDM-APP-11,Service account review for IDM-APP-11,Task,P3,Closed,aisha.murphy@client.example,2026-10-04
+TCK-10123,AST-1155,Load balancer pool update for PROC-APP-03,Task,P2,In Progress,zoe.garcia@client.example,2026-11-01
+TCK-10124,AST-1107,Linked server inventory for CRM-DB-03,Issue,P2,In Progress,tom.brown@client.example,2026-11-17
+TCK-10125,DMS-APP-12,Load balancer pool update for DMS-APP-12,Task,P2,Resolved,sam.garcia@client.example,2026-11-15
+TCK-10126,CRM-DB-02,Storage IOPS baseline needed for CRM-DB-02,Task,P4,OPEN,priya.nguyen@client.example,2026-10-13
+TCK-10127,fin-app-08,Agent install failed on FIN-APP-08,Task,P4,In Progress,jordan.patel@client.example,2026-11-07
+TCK-10128,AST-1154,Robocopy delta sync errors on FS-MEL-04,Risk,P4,Open,li.murphy@client.example,2026-10-21
+TCK-10129,DMS-APP-07,Agent install failed on DMS-APP-07,task,P4,In Progress,ken.smith@client.example,2026-11-19
+TCK-10130,AST-1035,Robocopy delta sync errors on FS-SYD-05,Blocker,P1,Closed,tom.okafor@client.example,2026-10-27
+TCK-10131,dms-app-04,Smoke test script missing for DMS-APP-04,Risk,P4,Closed,aisha.murphy@client.example,2026-10-13
+TCK-10132,AST-1059,Smoke test script missing for BI-APP-09,Task,P3,resolved,tom.garcia@client.example,2026-11-16
+TCK-10133,AST-1077,Service account review for FIN-APP-15,Issue,P4,Resolved,maria.chen@client.example,2026-11-22
+TCK-10134,AST-1070,Driver package update for PRT-SRV-15,Task,P4,Closed,li.okafor@client.example,2026-10-24
+TCK-10301,CRM-APP-13,Agent install failed on CRM-APP-13,Issue,P3,IN PROGRESS,maria.smith@client.example,2026-10-01
+TCK-10135,FIN-DB-09,Storage IOPS baseline needed for FIN-DB-09,Task,P3,Open,jordan.patel@client.example,2026-11-14
+TCK-10136,PRT-SRV-14,Queue export for PRT-SRV-14,Task,P3,In Progress,tom.patel@client.example,2026-10-26
+TCK-10137,AST-1179,Agent install failed on DMS-APP-23,Task,P2,Closed,ken.okafor@client.example,2026-11-16
+TCK-10138,AST-1171,Agent install failed on PROC-APP-01,task,P3,open,maria.smith@client.example,2026-10-14
+TCK-10139,AST-1045,Service account review for IDM-APP-06,Task,P3,Open,zoe.ito@client.example,"Oct 7, 2026"
+TCK-10140,AST-1114,Quota mapping for FS-MEL-03,issue,P4,Closed,zoe.ito@client.example,2026-10-24
+TCK-10141,AST-1098,Load balancer pool update for PROC-APP-07,Task,P2,resolved,tom.brown@client.example,2026-10-20
+TCK-10142,AST-1148,Collation check for FIN-DB-11,Blocker,P2,In Progress,zoe.patel@client.example,2026-11-25
+TCK-10143,FIN-DB-12,Backup job failing before cutover for FIN-DB-12,Task,P4,Open,priya.murphy@client.example,2026-10-08
+TCK-10144,BI-APP-01,Smoke test script missing for BI-APP-01,Issue,P4,open,li.patel@client.example,2026-10-09
+TCK-10145,crm-db-01,Storage IOPS baseline needed for CRM-DB-01,Blocker,P1,Resolved,alex.khan@client.example,2026-11-27
+TCK-10146,AST-1029,Retention label mapping for SPO-SITE-07,Blocker,P2,IN PROGRESS,maria.nguyen@client.example,2026-10-12
+TCK-10147,AST-1068,Queue export for PRT-SRV-04,Issue,P2,closed,zoe.smith@client.example,2026-11-02
+TCK-10148,AST-1063,Licence assignment pending for EXO-BATCH-07,Task,P2,Closed,jordan.okafor@client.example,2026-10-14
+TCK-10149,AST-1028,Service account review for CRM-APP-13,Blocker,P2,Closed,sam.ito@client.example,2026-10-01
+TCK-10150,FIN-APP-16,Agent install failed on FIN-APP-16,Task,P3,IN PROGRESS,jordan.okafor@client.example,2026-10-16
+TCK-10151,AST-1013,Smoke test script missing for IDM-APP-14,task,P3,Resolved,tom.khan@client.example,2026-11-24
+TCK-10152,AST-1179,Service account review for DMS-APP-23,Issue,P4,Closed,zoe.smith@client.example,2026-10-22
+TCK-10153,AST-1025,Load balancer pool update for FIN-APP-09,issue,P2,Closed,priya.murphy@client.example,2026-10-08
+TCK-10154,AST-1092,Load balancer pool update for BI-APP-01,blocker,P1,Resolved,sam.brown@client.example,2026-10-13
+TCK-10155,AST-1134,Smoke test script missing for PROC-APP-11,Blocker,P1,Closed,aisha.khan@client.example,2026-11-06
+TCK-10156,AST-1019,Load balancer pool update for DMS-APP-10,Issue,P4,Open,tom.okafor@client.example,2026-10-17
+TCK-10157,PROC-APP-12,Smoke test script missing for PROC-APP-12,Risk,P4,closed,maria.murphy@client.example,2026-11-17
+TCK-10158,AST-1152,Smoke test script missing for PROC-APP-04,Blocker,P1,resolved,sam.brown@client.example,2026-11-04
+TCK-10159,AST-1122,Mailbox move batch stalled for SPO-SITE-02,Blocker,P1,In Progress,jordan.nguyen@client.example,2026-11-19
+TCK-10160,AST-1128,Agent install failed on FIN-APP-16,Task,P2,OPEN,ken.garcia@client.example,2026-10-09
+TCK-10161,FIN-DB-18,Linked server inventory for FIN-DB-18,Blocker,P1,CLOSED,sam.chen@client.example,2026-11-16
+TCK-10162,AST-1132,Firewall rule request for FIN-APP-06,Issue,P2,Resolved,zoe.khan@client.example,2026-11-24
+TCK-10163,exo-batch-05,Licence assignment pending for EXO-BATCH-05,task,P2,Resolved,tom.smith@client.example,2026-10-25
+TCK-10164,AST-1075,Share permission audit for FS-SYD-03,Task,P2,Closed,jordan.chen@client.example,2026-10-22
+TCK-10165,AST-1163,Linked server inventory for FIN-DB-17,Task,P4,Closed,priya.nguyen@client.example,2026-10-16
+TCK-10166,PROC-APP-02,Service account review for PROC-APP-02,Task,P4,CLOSED,li.ito@client.example,2026-10-21
+TCK-10167,prt-srv-15,Queue export for PRT-SRV-15,Issue,P2,Resolved,maria.ito@client.example,2026-10-05
+TCK-10168,AST-1074,Long path names blocking copy on FS-MEL-02,Issue,P3,Open,li.patel@client.example,2026-10-06
+TCK-10169,PRT-SRV-13,Driver package update for PRT-SRV-13,Issue,P2,Resolved,ken.garcia@client.example,2026-11-22
+TCK-10170,DMS-APP-11,Service account review for DMS-APP-11,Issue,P3,In Progress,sam.patel@client.example,"Oct 25, 2026"
+TCK-10171,AST-1020,Smoke test script missing for BI-APP-11,Issue,P4,Closed,li.ito@client.example,2026-10-14
+TCK-10172,BI-APP-01,Service account review for BI-APP-01,Task,P4,Closed,jordan.ito@client.example,2026-11-22
+TCK-10173,AST-1140,Firewall rule request for BI-APP-08,Task,P3,Resolved,aisha.murphy@client.example,2026-10-15
+TCK-10174,fin-app-11,Firewall rule request for FIN-APP-11,Task,P3,In Progress,ken.khan@client.example,2026-11-04
+TCK-10175,AST-1011,Robocopy delta sync errors on FS-SYD-06,Task,P4,Resolved,priya.patel@client.example,2026-10-03
+TCK-10176,BI-APP-02,Smoke test script missing for BI-APP-02,Issue,P3,CLOSED,priya.nguyen@client.example,2026-11-10
+TCK-10177,DMS-APP-01,Service account review for DMS-APP-01,Blocker,P1,Resolved,aisha.nguyen@client.example,2026-10-08
+TCK-10178,AST-1063,Retention label mapping for EXO-BATCH-07,Issue,P3,Closed,tom.khan@client.example,2026-10-24
+TCK-10179,AST-1126,Driver package update for PRT-SRV-12,Blocker,P1,In Progress,aisha.brown@client.example,2026-10-03
+TCK-10180,DMS-APP-18,Firewall rule request for DMS-APP-18,task,P3,CLOSED,sam.okafor@client.example,2026-11-17
+TCK-10181,FIN-DB-01,Linked server inventory for FIN-DB-01,risk,P3,Closed,zoe.okafor@client.example,2026-11-09
+TCK-10182,AST-1048,Load balancer pool update for CRM-APP-04,Task,P2,Resolved,li.murphy@client.example,2026-10-17
+TCK-10183,AST-1030,Driver package update for PRT-SRV-09,Task,P4,Resolved,ken.patel@client.example,2026-10-27
+TCK-10184,AST-1155,Firewall rule request for PROC-APP-03,Blocker,P2,Resolved,priya.garcia@client.example,16/10/2026
+TCK-10185,AST-1011,Quota mapping for FS-SYD-06,Issue,P2,Resolved,maria.nguyen@client.example,2026-10-10
+TCK-10186,AST-1170,Storage IOPS baseline needed for FIN-DB-09,Task,P3,Closed,zoe.smith@client.example,2026-11-22
+TCK-10187,AST-1101,Service account review for DMS-APP-19,Task,P2,Resolved,priya.smith@client.example,2026-11-17
+TCK-10188,SPO-SITE-04,Site template mismatch for SPO-SITE-04,task,P2,In Progress,zoe.ito@client.example,2026-11-25
+TCK-10189,AST-1041,Backup job failing before cutover for CRM-DB-05,Task,P3,closed,tom.brown@client.example,2026-10-27
+TCK-10190,AST-1005,Robocopy delta sync errors on FS-MEL-05,Task,P3,In Progress,ken.chen@client.example,2026-10-05
+TCK-10191,AST-1066,Driver package update for PRT-SRV-18,Issue,P2,In Progress,sam.garcia@client.example,2026-10-25
+TCK-10055,AST-1066,Queue export for PRT-SRV-18,Blocker,P2,IN PROGRESS,alex.brown@client.example,2026-10-01
+TCK-10192,AST-1053,Backup job failing before cutover for FIN-DB-07,issue,P2,In Progress,aisha.brown@client.example,2026-11-10
+TCK-10193,BI-APP-02,Firewall rule request for BI-APP-02,Task,P2,Resolved,maria.nguyen@client.example,2026-10-28
+TCK-10194,AST-1128,Load balancer pool update for FIN-APP-16,Task,P4,resolved,jordan.nguyen@client.example,2026-11-15
+TCK-10195,IDM-APP-05,Agent install failed on IDM-APP-05,Task,P2,closed,li.patel@client.example,2026-10-08
+TCK-10196,AST-1175,Firewall rule request for FIN-APP-17,Task,P3,Closed,tom.ito@client.example,2026-10-18
+TCK-10197,AST-1175,Smoke test script missing for FIN-APP-17,Blocker,P1,In Progress,alex.brown@client.example,2026-11-08
+TCK-10198,IDM-APP-07,Service account review for IDM-APP-07,Task,P2,resolved,jordan.okafor@client.example,2026-10-02
+TCK-10199,FIN-APP-02,Smoke test script missing for FIN-APP-02,Task,P2,Closed,aisha.khan@client.example,2026-10-26
+TCK-10200,bi-app-05,Service account review for BI-APP-05,Issue,P4,Closed,alex.khan@client.example,2026-11-24
+TCK-10201,CRM-APP-08,Load balancer pool update for CRM-APP-08,task,P3,Closed,maria.smith@client.example,2026-11-14
+TCK-10202,IDM-APP-05,Smoke test script missing for IDM-APP-05,Task,P2,Resolved,priya.murphy@client.example,2026-11-20
+TCK-10203,AST-1173,Smoke test script missing for CRM-APP-06,risk,P2,Resolved,priya.chen@client.example,2026-10-06
+TCK-10204,FS-SYD-05,Long path names blocking copy on FS-SYD-05,Blocker,P2,Closed,li.okafor@client.example,2026-11-05
+TCK-10205,AST-1076,Smoke test script missing for CRM-APP-11,BLOCKER,P2,CLOSED,ken.patel@client.example,04/11/2026
+TCK-10206,dms-app-20,Load balancer pool update for DMS-APP-20,Task,P4,Resolved,priya.smith@client.example,2026-11-23
+TCK-10207,FIN-DB-02,Linked server inventory for FIN-DB-02,Issue,P3,Resolved,aisha.okafor@client.example,2026-11-17
+TCK-10208,PRT-SRV-15,Driver package update for PRT-SRV-15,risk,P2,in progress,tom.ito@client.example,2026-11-15
+TCK-10209,idm-app-02,Load balancer pool update for IDM-APP-02,Blocker,P2,Resolved,ken.smith@client.example,2026-11-12
+TCK-10210,SPO-SITE-02,Retention label mapping for SPO-SITE-02,task,P2,Open,maria.ito@client.example,2026-10-28
+TCK-10211,AST-1083,Queue export for PRT-SRV-14,issue,P2,Closed,aisha.brown@client.example,2026-11-15
+TCK-10212,AST-1049,Load balancer pool update for FIN-APP-02,Issue,P4,In Progress,li.okafor@client.example,2026-11-09
+TCK-10213,AST-1063,Site template mismatch for EXO-BATCH-07,task,P3,closed,jordan.chen@client.example,2026-10-03
+TCK-10214,AST-1179,Agent install failed on DMS-APP-23,Task,P4,Resolved,tom.brown@client.example,2026-11-20
+TCK-10215,AST-1097,Long path names blocking copy on FS-MEL-01,Blocker,P1,Resolved,alex.garcia@client.example,2026-11-17
+TCK-10216,crm-app-01,Load balancer pool update for CRM-APP-01,Blocker,P1,Resolved,jordan.murphy@client.example,2026-11-25
+TCK-10217,DMS-APP-21,Service account review for DMS-APP-21,Task,P3,resolved,jordan.brown@client.example,2026-10-24
+TCK-10218,AST-1013,Agent install failed on IDM-APP-14,issue,P4,Resolved,zoe.ito@client.example,2026-11-20
+TCK-10219,FIN-DB-06,Linked server inventory for FIN-DB-06,Issue,P4,In Progress,jordan.smith@client.example,2026-10-09
+TCK-10220,AST-1139,Service account review for DMS-APP-15,Task,P2,In Progress,li.nguyen@client.example,2026-11-24
+TCK-10221,AST-1136,Linked server inventory for CRM-DB-04,Task,P4,Resolved,zoe.garcia@client.example,2026-10-04
+TCK-10222,FS-MEL-01,Robocopy delta sync errors on FS-MEL-01,Issue,P4,Resolved,jordan.nguyen@client.example,2026-10-08
+TCK-10223,EXO-BATCH-07,Site template mismatch for EXO-BATCH-07,Risk,P2,Open,zoe.patel@client.example,2026-10-21
+TCK-10224,AST-1079,Site template mismatch for EXO-BATCH-08,Issue,P3,Closed,sam.patel@client.example,2026-10-23
+TCK-10225,AST-1113,Agent install failed on DMS-APP-05,Blocker,P1,Resolved,alex.murphy@client.example,2026-10-21
+TCK-10226,AST-1006,Agent install failed on PROC-APP-09,issue,P2,Closed,ken.patel@client.example,2026-10-03
+TCK-10227,AST-1062,Smoke test script missing for PROC-APP-05,issue,P3,Resolved,ken.garcia@client.example,2026-10-27
+TCK-10228,AST-1165,Retention label mapping for SPO-SITE-08,Task,P4,Resolved,maria.patel@client.example,2026-11-28
+TCK-10229,PROC-APP-01,Firewall rule request for PROC-APP-01,Task,P4,In Progress,priya.okafor@client.example,2026-11-11
+TCK-10230,fin-app-04,Firewall rule request for FIN-APP-04,Blocker,P2,Resolved,ken.chen@client.example,2026-10-04
+TCK-10231,DMS-APP-09,Service account review for DMS-APP-09,issue,P4,Resolved,sam.patel@client.example,2026-10-16
+TCK-10232,AST-1180,Storage IOPS baseline needed for CRM-DB-07,issue,P3,closed,priya.garcia@client.example,2026-11-23
+TCK-10233,PROC-APP-01,Firewall rule request for PROC-APP-01,Blocker,P1,CLOSED,alex.garcia@client.example,2026-10-15
+TCK-10234,AST-1124,Backup job failing before cutover for CRM-DB-02,Task,P4,open,priya.khan@client.example,2026-11-06
+TCK-10235,CRM-APP-05,Service account review for CRM-APP-05,Issue,P3,In Progress,jordan.okafor@client.example,2026-11-16
+TCK-10236,FIN-DB-01,Linked server inventory for FIN-DB-01,Issue,P2,OPEN,tom.smith@client.example,2026-10-13
+TCK-10237,IDM-APP-13,Smoke test script missing for IDM-APP-13,Task,P4,Closed,aisha.murphy@client.example,2026-10-10
+TCK-10238,AST-1003,Driver package update for PRT-SRV-16,Blocker,P1,RESOLVED,aisha.murphy@client.example,2026-11-09
+TCK-10239,AST-1100,Load balancer pool update for CRM-APP-08,task,P2,Closed,aisha.murphy@client.example,2026-11-17
+TCK-10240,AST-1055,Firewall rule request for FIN-APP-11,issue,P2,Closed,sam.ito@client.example,2026-11-19
+TCK-10241,IDM-APP-01,Service account review for IDM-APP-01,Issue,P4,Closed,tom.okafor@client.example,2026-11-15
+TCK-10242,exo-batch-08,Site template mismatch for EXO-BATCH-08,Issue,P2,Resolved,alex.chen@client.example,2026-11-08
+TCK-10243,CRM-APP-01,Load balancer pool update for CRM-APP-01,Blocker,P1,In Progress,jordan.nguyen@client.example,2026-10-19
+TCK-10244,AST-1059,Firewall rule request for BI-APP-09,Task,P3,IN PROGRESS,aisha.patel@client.example,2026-10-25
+TCK-10245,AST-1149,Smoke test script missing for CRM-APP-02,Blocker,P2,in progress,tom.smith@client.example,2026-11-24
+TCK-10246,FIN-DB-13,Linked server inventory for FIN-DB-13,BLOCKER,P1,Resolved,alex.chen@client.example,2026-10-21
+TCK-10247,SPO-SITE-03,Mailbox move batch stalled for SPO-SITE-03,Blocker,P2,resolved,priya.chen@client.example,2026-10-18
+TCK-10248,PRT-SRV-07,Driver package update for PRT-SRV-07,Issue,P2,Closed,jordan.brown@client.example,2026-10-05
+TCK-10249,FS-MEL-07,Share permission audit for FS-MEL-07,Blocker,P1,Resolved,ken.murphy@client.example,2026-10-24
+TCK-10250,AST-1020,Service account review for BI-APP-11,BLOCKER,P1,Open,li.okafor@client.example,2026-10-12
+TCK-10251,AST-1162,Load balancer pool update for PROC-APP-12,Risk,P3,Closed,sam.nguyen@client.example,2026-10-13
+TCK-10252,AST-1054,Share permission audit for FS-SYD-01,Issue,P4,Open,ken.chen@client.example,2026-10-06
+TCK-10253,AST-1053,Backup job failing before cutover for FIN-DB-07,Issue,P2,Resolved,aisha.okafor@client.example,2026-11-16
+TCK-10254,AST-1058,Firewall rule request for DMS-APP-07,Issue,P4,open,zoe.smith@client.example,2026-11-25
+TCK-10255,EXO-BATCH-10,Site template mismatch for EXO-BATCH-10,Task,P2,Closed,tom.garcia@client.example,2026-10-13
+TCK-10256,EXO-BATCH-09,Site template mismatch for EXO-BATCH-09,Issue,P4,Closed,zoe.khan@client.example,2026-10-12
+TCK-10077,FIN-APP-06,Firewall rule request for FIN-APP-06,Blocker,P2,IN PROGRESS,priya.chen@client.example,2026-10-01
+TCK-10257,AST-1115,Robocopy delta sync errors on FS-SYD-08,Task,P4,Closed,alex.ito@client.example,2026-10-06
+TCK-10258,AST-1178,Agent install failed on DMS-APP-09,Task,P2,In Progress,zoe.ito@client.example,2026-11-08
+TCK-10095,fs-mel-06,Share permission audit for FS-MEL-06,Issue,P2,IN PROGRESS,priya.brown@client.example,2026-10-01
+TCK-10259,PRT-SRV-11,Driver package update for PRT-SRV-11,BLOCKER,P1,closed,sam.nguyen@client.example,2026-10-06
+TCK-10260,AST-1061,Service account review for CRM-APP-05,Task,P3,Resolved,tom.nguyen@client.example,2026-11-16
+TCK-10261,AST-1151,Agent install failed on FIN-APP-08,Task,P2,RESOLVED,tom.khan@client.example,2026-11-26
+TCK-10262,AST-1055,Service account review for FIN-APP-11,blocker,P1,CLOSED,maria.brown@client.example,2026-10-06
+TCK-10263,IDM-APP-10,Firewall rule request for IDM-APP-10,issue,P2,In Progress,zoe.chen@client.example,2026-10-17
+TCK-10264,SPO-SITE-09,Licence assignment pending for SPO-SITE-09,Task,P4,In Progress,maria.nguyen@client.example,2026-10-06
+TCK-10265,IDM-APP-05,Load balancer pool update for IDM-APP-05,Task,P2,Resolved,priya.ito@client.example,2026-11-19
+TCK-10266,AST-1161,Smoke test script missing for DMS-APP-08,Issue,P4,Resolved,priya.okafor@client.example,2026-10-07
+TCK-10267,DMS-APP-02,Firewall rule request for DMS-APP-02,task,P2,Resolved,sam.chen@client.example,2026-10-20
+TCK-10268,AST-1162,Agent install failed on PROC-APP-12,Blocker,P2,OPEN,jordan.ito@client.example,2026-10-22
+TCK-10269,bi-app-10,Firewall rule request for BI-APP-10,Task,P4,Resolved,aisha.nguyen@client.example,2026-11-17
+TCK-10270,AST-1142,Collation check for FIN-DB-15,task,P4,Resolved,sam.brown@client.example,2026-11-27
+TCK-10271,IDM-APP-13,Service account review for IDM-APP-13,Issue,P4,Closed,li.okafor@client.example,2026-10-22
+TCK-10272,AST-1155,Smoke test script missing for PROC-APP-03,Issue,P4,Resolved,jordan.murphy@client.example,2026-10-03
+TCK-10273,DMS-APP-07,Smoke test script missing for DMS-APP-07,Issue,P3,Open,priya.garcia@client.example,2026-11-20
+TCK-10274,BI-APP-05,Firewall rule request for BI-APP-05,task,P4,Closed,sam.okafor@client.example,2026-10-26
+TCK-10275,AST-1160,Agent install failed on BI-APP-04,Task,P3,Resolved,zoe.nguyen@client.example,2026-10-19
+TCK-10276,AST-1099,Service account review for DMS-APP-14,task,P4,Resolved,zoe.smith@client.example,2026-11-04
+TCK-10277,EXO-BATCH-06,Mailbox move batch stalled for EXO-BATCH-06,Blocker,P1,Closed,maria.chen@client.example,2026-10-12
+TCK-10278,AST-1055,Smoke test script missing for FIN-APP-11,Blocker,P2,In Progress,sam.murphy@client.example,2026-10-27
+TCK-10279,IDM-APP-08,Firewall rule request for IDM-APP-08,BLOCKER,P2,RESOLVED,tom.okafor@client.example,2026-11-13
+TCK-10280,DMS-APP-15,Service account review for DMS-APP-15,Task,P2,Closed,ken.okafor@client.example,2026-10-03
+TCK-10281,IDM-APP-14,Agent install failed on IDM-APP-14,Risk,P3,Resolved,ken.nguyen@client.example,2026-10-01
+TCK-10282,AST-1169,Firewall rule request for DMS-APP-17,Task,P3,Closed,ken.ito@client.example,2026-10-02
+TCK-10283,AST-1051,Smoke test script missing for IDM-APP-01,Blocker,P1,Closed,zoe.murphy@client.example,2026-11-16
+TCK-10284,AST-1121,Service account review for PROC-APP-06,issue,P2,Open,tom.khan@client.example,"Oct 25, 2026"
+TCK-10285,AST-1075,Quota mapping for FS-SYD-03,Risk,P3,Closed,zoe.murphy@client.example,2026-11-07
+TCK-10286,BI-APP-04,Smoke test script missing for BI-APP-04,task,P4,IN PROGRESS,zoe.nguyen@client.example,2026-11-23
+TCK-10287,dms-app-07,Load balancer pool update for DMS-APP-07,issue,P4,Resolved,aisha.smith@client.example,2026-11-17
+TCK-10288,AST-1169,Agent install failed on DMS-APP-17,Task,P3,Closed,aisha.nguyen@client.example,2026-11-16
+TCK-10289,AST-1070,Queue export for PRT-SRV-15,Blocker,P2,Closed,sam.smith@client.example,2026-10-23
+TCK-10290,AST-1163,Collation check for FIN-DB-17,Task,P3,OPEN,sam.murphy@client.example,2026-11-24
+TCK-10291,fin-app-02,Agent install failed on FIN-APP-02,Risk,P4,closed,alex.patel@client.example,2026-10-19
+TCK-10201,AST-1100,Load balancer pool update for CRM-APP-08,task,P3,CLOSED,maria.smith@client.example,2026-10-01
+TCK-10292,AST-1100,Load balancer pool update for CRM-APP-08,Task,P4,Resolved,priya.okafor@client.example,2026-10-12
+TCK-10293,DMS-APP-22,Firewall rule request for DMS-APP-22,Task,P3,Closed,jordan.smith@client.example,2026-10-04
+TCK-10294,AST-1046,Driver package update for PRT-SRV-05,Task,P2,Closed,aisha.ito@client.example,2026-10-26
+TCK-10295,DMS-APP-14,Firewall rule request for DMS-APP-14,Task,P3,Closed,alex.khan@client.example,2026-11-28
+TCK-10296,AST-1143,Smoke test script missing for CRM-APP-01,Issue,P4,Resolved,priya.nguyen@client.example,2026-11-21
+TCK-10297,AST-1171,Firewall rule request for PROC-APP-01,Risk,P2,Open,aisha.patel@client.example,2026-10-16
+TCK-10298,fin-db-05,Backup job failing before cutover for FIN-DB-05,Issue,P2,Resolved,maria.khan@client.example,2026-10-10
+TCK-10299,FIN-DB-12,Backup job failing before cutover for FIN-DB-12,Issue,P3,Open,alex.smith@client.example,2026-11-27
+TCK-10300,AST-1165,Mailbox move batch stalled for SPO-SITE-08,Task,P2,Closed,li.garcia@client.example,2026-10-05
+TCK-10301,AST-1028,Agent install failed on CRM-APP-13,Issue,P3,in progress,maria.smith@client.example,2026-10-23
+TCK-10302,AST-1161,Agent install failed on DMS-APP-08,Issue,P3,Resolved,li.chen@client.example,2026-10-18
+TCK-10303,AST-1092,Load balancer pool update for BI-APP-01,risk,P3,In Progress,sam.nguyen@client.example,2026-10-06
+TCK-10304,AST-1062,Service account review for PROC-APP-05,risk,P2,Open,tom.patel@client.example,2026-10-05
+TCK-10305,AST-1171,Firewall rule request for PROC-APP-01,blocker,P1,In Progress,aisha.patel@client.example,2026-10-08
+TCK-10306,AST-1118,Service account review for DMS-APP-01,issue,P2,RESOLVED,sam.brown@client.example,2026-11-28
+TCK-10307,AST-1091,Robocopy delta sync errors on FS-MEL-06,Issue,P2,Resolved,tom.okafor@client.example,2026-10-24
+TCK-10308,AST-1071,Collation check for FIN-DB-06,Issue,P4,Closed,tom.brown@client.example,2026-10-13
+TCK-10309,AST-1171,Smoke test script missing for PROC-APP-01,Issue,P4,In Progress,jordan.murphy@client.example,2026-11-02
+TCK-10310,FIN-APP-17,Firewall rule request for FIN-APP-17,Blocker,P2,Resolved,ken.okafor@client.example,2026-10-02
+TCK-10311,CRM-DB-03,Storage IOPS baseline needed for CRM-DB-03,Issue,P3,RESOLVED,li.garcia@client.example,2026-10-03
+TCK-10312,FIN-APP-02,Smoke test script missing for FIN-APP-02,Task,P3,Closed,sam.ito@client.example,2026-10-17
+TCK-10313,AST-1006,Service account review for PROC-APP-09,Issue,P2,Resolved,maria.okafor@client.example,2026-11-03
+TCK-10314,AST-1039,Share permission audit for FS-SYD-07,Issue,P4,RESOLVED,sam.murphy@client.example,2026-10-02
+TCK-10315,FIN-DB-18,Storage IOPS baseline needed for FIN-DB-18,Issue,P2,closed,sam.patel@client.example,2026-11-22
+TCK-10316,FIN-DB-17,Collation check for FIN-DB-17,issue,P2,Closed,tom.ito@client.example,2026-11-27
+TCK-10317,AST-1088,Load balancer pool update for CRM-APP-09,Task,P4,Open,maria.smith@client.example,2026-11-18
+TCK-10318,CRM-APP-07,Load balancer pool update for CRM-APP-07,blocker,P2,Resolved,zoe.brown@client.example,2026-11-06
+TCK-10319,AST-1160,Service account review for BI-APP-04,BLOCKER,P1,Resolved,maria.murphy@client.example,2026-11-20
+TCK-10320,AST-1100,Service account review for CRM-APP-08,Issue,P3,Resolved,maria.nguyen@client.example,2026-11-09
+TCK-10321,AST-1050,Smoke test script missing for FIN-APP-01,Blocker,P1,Resolved,aisha.ito@client.example,2026-10-20
+TCK-10322,PROC-APP-09,Load balancer pool update for PROC-APP-09,Risk,P2,Open,li.patel@client.example,2026-11-02
+TCK-10323,AST-1069,Service account review for DMS-APP-22,Task,P4,in progress,jordan.patel@client.example,2026-10-15
+TCK-10324,AST-1125,Queue export for PRT-SRV-08,Task,P2,In Progress,sam.murphy@client.example,2026-10-11
+TCK-10325,FS-SYD-07,Share permission audit for FS-SYD-07,task,P3,IN PROGRESS,aisha.patel@client.example,2026-10-20
+TCK-10326,AST-1080,Firewall rule request for BI-APP-07,Issue,P4,Closed,priya.nguyen@client.example,2026-10-15
+TCK-10327,EXO-BATCH-06,Mailbox move batch stalled for EXO-BATCH-06,issue,P4,Open,maria.chen@client.example,2026-10-03
+TCK-10328,CRM-DB-02,Linked server inventory for CRM-DB-02,Blocker,P2,Closed,alex.brown@client.example,2026-11-14
+TCK-10329,FIN-APP-01,Agent install failed on FIN-APP-01,BLOCKER,P1,open,sam.okafor@client.example,2026-10-22
+TCK-10330,AST-1138,Firewall rule request for IDM-APP-03,Task,P4,Resolved,li.ito@client.example,2026-10-24
+TCK-10331,idm-app-09,Service account review for IDM-APP-09,Risk,P2,Open,aisha.chen@client.example,2026-11-24
+TCK-10332,AST-1026,Agent install failed on PROC-APP-02,Task,P2,Open,li.okafor@client.example,2026-10-04
+TCK-10333,AST-1095,Mailbox move batch stalled for EXO-BATCH-10,Issue,P4,RESOLVED,zoe.garcia@client.example,2026-10-04
+TCK-10334,idm-app-15,Service account review for IDM-APP-15,Blocker,P1,CLOSED,tom.ito@client.example,2026-11-10
+TCK-10335,AST-1158,Agent install failed on IDM-APP-13,Issue,P4,Open,alex.smith@client.example,2026-10-24
+TCK-10336,exo-batch-07,Licence assignment pending for EXO-BATCH-07,issue,P3,In Progress,maria.nguyen@client.example,2026-10-15
+TCK-10337,AST-1046,Driver package update for PRT-SRV-05,Blocker,P1,Open,maria.smith@client.example,2026-11-24
+TCK-10338,PROC-APP-13,Load balancer pool update for PROC-APP-13,risk,P2,In Progress,zoe.chen@client.example,2026-10-26
+TCK-10339,AST-1174,Agent install failed on DMS-APP-16,Blocker,P2,RESOLVED,maria.brown@client.example,2026-10-05
+TCK-10340,AST-1146,Collation check for FIN-DB-02,task,P3,Resolved,aisha.patel@client.example,2026-10-07
+TCK-10341,AST-1115,Long path names blocking copy on FS-SYD-08,risk,P2,Closed,zoe.smith@client.example,2026-10-08
+TCK-10342,PRT-SRV-04,Driver package update for PRT-SRV-04,Task,P2,Closed,aisha.patel@client.example,2026-11-25
+TCK-10343,AST-1131,Driver package update for PRT-SRV-01,Task,P3,Resolved,priya.garcia@client.example,2026-10-03
+TCK-10344,CRM-DB-04,Storage IOPS baseline needed for CRM-DB-04,Issue,P2,Open,maria.khan@client.example,2026-10-27
+TCK-10345,AST-1043,Service account review for FIN-APP-07,Issue,P3,Open,jordan.garcia@client.example,2026-11-24
+TCK-10346,AST-1047,Smoke test script missing for FIN-APP-04,Blocker,P2,Closed,sam.ito@client.example,2026-11-05
+TCK-10347,AST-1126,Driver package update for PRT-SRV-12,Task,P3,Closed,jordan.ito@client.example,2026-10-26
+TCK-10348,FIN-APP-07,Load balancer pool update for FIN-APP-07,Issue,P2,Resolved,priya.murphy@client.example,2026-10-03
+TCK-10215,AST-1097,Long path names blocking copy on FS-MEL-01,Blocker,P1,RESOLVED,alex.garcia@client.example,2026-10-01
+TCK-10349,AST-1106,Load balancer pool update for IDM-APP-12,issue,P2,Open,ken.brown@client.example,2026-10-23

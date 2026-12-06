@@ -1,0 +1,181 @@
+asset_id,asset_name,asset_type,workload,criticality,wave,migration_status,owner_team,last_updated
+AST-1001,IDM-APP-07,Application Server,Identity-AD,Tier 2,2,WIP,Infrastructure,2026-11-14
+AST-1002,FIN-APP-05,Application Server,Finance-GL,Tier 2,W1,MIGRATED,Finance Apps,2026-10-06
+AST-1003,PRT-SRV-16,Print Server,Print-Services,T3,Wave 4,Not Started,Infrastructure,2026-09-18
+AST-1004,FIN-APP-03,Application Server,Finance-GL,T1,W1,MIGRATED,Finance Apps,2026-10-17
+AST-1005,FS-MEL-05,File Server,File-Services-MEL,Tier 3,Wave 3,Scheduled,Infrastructure,2026-11-06
+AST-1006,PROC-APP-09,Application Server,Procurement,Standard,Wave 3,Not Started,Corporate Apps,2026-10-28
+AST-1007,IDM-APP-04,Application Server,Identity-AD,Tier 2,Wave 1,Complete,Infrastructure,2026-10-13
+AST-1008,PRT-SRV-13,Print Server,Print-Services,Business Critical,Wave 3,Pending,Infrastructure,2026-09-12
+AST-1009,FIN-DB-18,Database Server,Finance-GL,Tier 3,W4,Pending,Finance Apps,2026-11-24
+AST-1010,SPO-SITE-13,M365 Workload,Intranet-SharePoint,Tier 2,W4,Not Started,Digital Workplace,2026-11-25
+AST-1011,FS-SYD-06,File Server,File-Services-SYD,Tier 2,Wave 4,Not Started,Infrastructure,2026-09-13
+AST-1012,FS-SYD-04,File Server,File-Services-SYD,Tier 3,wave 3,Scheduled,Infrastructure,2026-11-12
+AST-1013,IDM-APP-14,Application Server,Identity-AD,Standard,Wave 3,Scheduled,Infrastructure,2026-11-13
+AST-1014,FIN-APP-10,Application Server,Finance-GL,T2,W2,Scheduled,Finance Apps,2026-10-11
+AST-1015,FIN-DB-14,Database Server,Finance-GL,Tier 2,Wave 3,Not Started,Finance Apps,2026-11-04
+AST-1016,BI-APP-05,Application Server,BI-Reporting,Important,W2,In Progress,Data & Analytics,2026-11-11
+AST-1017,EXO-BATCH-04,M365 Workload,M365-Mailboxes,Important,Wave 2,Done,Digital Workplace,2026-10-01
+AST-1018,IDM-APP-17,Application Server,Identity-AD,T3,Wave 4,Not Started,Infrastructure,2026-10-19
+AST-1019,DMS-APP-10,Application Server,Document-Mgmt,Standard,2,In Progress,Corporate Apps,2026-11-16
+AST-1020,BI-APP-11,Application Server,BI-Reporting,Tier 3,W3,Not Started,Data & Analytics,2026-09-02
+AST-1021,FIN-DB-16,Database Server,Finance-GL,Tier 2,Wave 4,Pending,Finance Apps,2026-11-15
+AST-1022,FIN-DB-12,Database Server,Finance-GL,Standard,Wave 3,Not Started,Finance Apps,2026-10-18
+AST-1023,PRT-SRV-10,Print Server,Print-Services,T3,Wave 3,In Progress,Infrastructure,2026-10-18
+AST-1024,SPO-SITE-09,M365 Workload,Intranet-SharePoint,Standard,wave 2,Complete,Digital Workplace,2026-10-10
+AST-1025,FIN-APP-09,Application Server,Finance-GL,Tier 2,2,In Progress,Finance Apps,2026-09-08
+AST-1026,PROC-APP-02,Application Server,Procurement,Tier 1,1,MIGRATED,Corporate Apps,2026-11-19
+AST-1027,FIN-DB-03,Database Server,Finance-GL,Tier 3,Wave 1,Done,Finance Apps,2026-09-24
+AST-1028,CRM-APP-13,Application Server,CRM-Sales,T3,Wave 4,Pending,Sales Platforms,2026-09-21
+AST-1029,SPO-SITE-07,M365 Workload,Intranet-SharePoint,Tier 3,W2,WIP,Digital Workplace,2026-11-13
+AST-1030,PRT-SRV-09,Print Server,Print-Services,T2,Wave 2,MIGRATED,Infrastructure,2026-11-26
+AST-1031,SPO-SITE-12,M365 Workload,Intranet-SharePoint,Tier 1,W4,Not Started,Digital Workplace,2026-11-16
+AST-1032,HR-PAY-DB-01,Database Server,HR-Payroll,T1,TBC,Not Started,HR Systems,2026-11-10
+AST-1033,DMS-APP-11,Application Server,Document-Mgmt,Tier 3,Wave 2,Not Started,Corporate Apps,2026-10-23
+AST-1034,EXO-BATCH-09,M365 Workload,M365-Mailboxes,Tier 3,Wave 4,Pending,Digital Workplace,2026-11-24
+AST-1035,FS-SYD-05,File Server,File-Services-SYD,Standard,Wave 4,Pending,Infrastructure,2026-11-18
+AST-1036,DMS-APP-06,Application Server,Document-Mgmt,Business Critical,2,IN PROGRESS,Corporate Apps,2026-09-17
+AST-1037,EXO-BATCH-05,M365 Workload,M365-Mailboxes,T1,Wave 2,Scheduled,Digital Workplace,2026-10-03
+AST-1038,IDM-APP-16,Application Server,Identity-AD,Standard,Wave 4,Scheduled,Infrastructure,2026-10-24
+AST-1039,FS-SYD-07,File Server,File-Services-SYD,T2,Wave 4,Not Started,Infrastructure,2026-10-15
+AST-1040,DMS-APP-13,Application Server,Document-Mgmt,Tier 3,wave 2,In Progress,Corporate Apps,2026-11-01
+AST-1041,CRM-DB-05,Database Server,CRM-Sales,Tier 3,Wave 2,MIGRATED,Sales Platforms,2026-09-05
+AST-1042,IDM-APP-08,Application Server,Identity-AD,T2,wave 2,WIP,Infrastructure,2026-11-18
+AST-1043,FIN-APP-07,Application Server,Finance-GL,Tier 3,2,WIP,Finance Apps,2026-10-21
+AST-1044,IDM-APP-09,Application Server,Identity-AD,Tier 3,W2,migrated,Infrastructure,2026-09-02
+AST-1045,IDM-APP-06,Application Server,Identity-AD,Important,Wave 2,Done,Infrastructure,2026-11-18
+AST-1046,PRT-SRV-05,Print Server,Print-Services,T3,Wave 2,IN PROGRESS,Infrastructure,2026-11-22
+AST-1047,FIN-APP-04,Application Server,Finance-GL,Tier 2,Wave 1,MIGRATED,Finance Apps,2026-11-01
+AST-1048,CRM-APP-04,Application Server,CRM-Sales,Important,Wave 2,Scheduled,Sales Platforms,2026-09-19
+AST-1049,FIN-APP-02,Application Server,Finance-GL,Tier 2,Wave 1,migrated,Finance Apps,2026-11-27
+AST-1050,FIN-APP-01,Application Server,Finance-GL,Tier 3,Wave 1,Complete,Finance Apps,2026-11-01
+AST-1051,IDM-APP-01,Application Server,Identity-AD,Tier 3,Wave 1,Complete,Infrastructure,2026-09-20
+AST-1052,FIN-APP-12,Application Server,Finance-GL,Tier 2,Wave 2,Pending,Finance Apps,2026-10-10
+AST-1053,FIN-DB-07,Database Server,Finance-GL,Tier 3,wave 2,Done,Finance Apps,2026-11-15
+AST-1054,FS-SYD-01,File Server,File-Services-SYD,Standard,Wave 1,MIGRATED,Infrastructure,2026-10-19
+AST-1055,FIN-APP-11,Application Server,Finance-GL,Tier 1,wave 2,Not Started,Finance Apps,2026-10-05
+AST-1056,IDM-APP-05,Application Server,Identity-AD,Tier 3,W2,In Progress,Infrastructure,2026-09-12
+AST-1057,IDM-APP-02,Application Server,Identity-AD,Tier 3,W1,Complete,Infrastructure,2026-10-15
+AST-1058,DMS-APP-07,Application Server,Document-Mgmt,Important,Wave 2,Not Started,Corporate Apps,2026-09-02
+AST-1059,BI-APP-09,Application Server,BI-Reporting,Standard,Wave 3,Not Started,Data & Analytics,2026-11-24
+AST-1060,CRM-DB-01,Database Server,CRM-Sales,T1,W1,MIGRATED,Sales Platforms,2026-11-06
+AST-1061,CRM-APP-05,Application Server,CRM-Sales,T2,W2,Complete,Sales Platforms,2026-11-07
+AST-1062,PROC-APP-05,Application Server,Procurement,Tier 3,2,In Progress,Corporate Apps,2026-09-14
+AST-1063,EXO-BATCH-07,M365 Workload,M365-Mailboxes,Important,W3,Not Started,Digital Workplace,2026-11-02
+AST-1064,EXO-BATCH-01,M365 Workload,M365-Mailboxes,T3,Wave 1,Complete,Digital Workplace,2026-10-17
+AST-1065,SPO-SITE-11,M365 Workload,Intranet-SharePoint,T2,Wave 3,Pending,Digital Workplace,2026-11-28
+AST-1066,PRT-SRV-18,Print Server,Print-Services,Tier 3,TBC,Not Started,Infrastructure,2026-11-26
+AST-1067,FS-MEL-07,File Server,File-Services-MEL,Tier 3,Wave 4,Not Started,Infrastructure,2026-10-18
+AST-1068,PRT-SRV-04,Print Server,Print-Services,Standard,2,MIGRATED,Infrastructure,2026-11-02
+AST-1069,DMS-APP-22,Application Server,Document-Mgmt,T1,wave 4,Scheduled,Corporate Apps,2026-10-19
+AST-1070,PRT-SRV-15,Print Server,Print-Services,Standard,4,Not Started,Infrastructure,2026-10-28
+AST-1071,FIN-DB-06,Database Server,Finance-GL,T2,Wave 1,migrated,Finance Apps,2026-11-01
+AST-1072,PROC-APP-15,Application Server,Procurement,Tier 2,W4,Not Started,Corporate Apps,2026-09-22
+AST-1073,CRM-APP-12,Application Server,CRM-Sales,Important,W3,Not Started,Sales Platforms,2026-09-11
+AST-1074,FS-MEL-02,File Server,File-Services-MEL,Standard,Wave 2,In Progress,Infrastructure,2026-10-27
+AST-1075,FS-SYD-03,File Server,File-Services-SYD,T1,wave 3,In Progress,Infrastructure,2026-11-05
+AST-1076,CRM-APP-11,Application Server,CRM-Sales,Tier 1,Wave 3,Not Started,Sales Platforms,2026-10-25
+AST-1077,FIN-APP-15,Application Server,Finance-GL,Tier 1,Wave 3,Scheduled,Finance Apps,2026-09-17
+AST-1078,SPO-SITE-05,M365 Workload,Intranet-SharePoint,Tier 2,wave 1,In Progress,Digital Workplace,2026-09-02
+AST-1079,EXO-BATCH-08,M365 Workload,M365-Mailboxes,1,wave 3,Scheduled,Digital Workplace,2026-10-24
+AST-1080,BI-APP-07,Application Server,BI-Reporting,Important,wave 2,Complete,Data & Analytics,2026-11-10
+AST-1081,FS-SYD-02,File Server,File-Services-SYD,T2,Wave 1,Done,Infrastructure,2026-11-23
+AST-1082,SPO-SITE-04,M365 Workload,Intranet-SharePoint,Tier 2,Wave 1,MIGRATED,Digital Workplace,2026-10-09
+AST-1083,PRT-SRV-14,Print Server,Print-Services,T3,Wave 3,Scheduled,Infrastructure,2026-10-02
+AST-1084,FIN-APP-13,Application Server,Finance-GL,Standard,Wave 3,In Progress,Finance Apps,2026-11-25
+AST-1085,PRT-SRV-11,Print Server,Print-Services,Tier 3,W3,Not Started,Infrastructure,2026-09-06
+AST-1086,PRT-SRV-07,Print Server,Print-Services,T3,2,MIGRATED,Infrastructure,2026-09-07
+AST-1087,SPO-SITE-03,M365 Workload,Intranet-SharePoint,Tier 3,Wave 1,Done,Digital Workplace,2026-11-01
+AST-1088,CRM-APP-09,Application Server,CRM-Sales,Tier 3,Wave 3,Not Started,Sales Platforms,2026-09-19
+AST-1089,BI-APP-10,Application Server,BI-Reporting,Important,Wave 3,Not Started,Data & Analytics,2026-11-25
+AST-1090,BI-APP-03,Application Server,BI-Reporting,T3,W2,WIP,Data & Analytics,2026-09-17
+AST-1091,FS-MEL-06,File Server,File-Services-MEL,T3,wave 3,Not Started,Infrastructure,2026-10-21
+AST-1092,BI-APP-01,Application Server,BI-Reporting,Tier 2,Wave 1,Done,Data & Analytics,2026-09-10
+AST-1093,CRM-APP-07,Application Server,CRM-Sales,T3,Wave 2,MIGRATED,Sales Platforms,2026-10-20
+AST-1094,CRM-APP-03,Application Server,CRM-Sales,Tier 2,wave 1,Complete,Sales Platforms,2026-10-09
+AST-1095,EXO-BATCH-10,M365 Workload,M365-Mailboxes,Tier 1,,Scheduled,Digital Workplace,2026-09-27
+AST-1096,FIN-DB-10,Database Server,Finance-GL,Business Critical,Wave 3,Pending,Finance Apps,2026-10-02
+AST-1097,FS-MEL-01,File Server,File-Services-MEL,T3,Wave 1,Done,Infrastructure,2026-10-13
+AST-1098,PROC-APP-07,Application Server,Procurement,Tier 2,wave 3,In Progress,Corporate Apps,2026-09-16
+AST-1099,DMS-APP-14,Application Server,Document-Mgmt,Tier 2,2,Not Started,Corporate Apps,2026-09-14
+AST-1100,CRM-APP-08,Application Server,CRM-Sales,Tier 3,Wave 3,In Progress,Sales Platforms,2026-09-04
+AST-1101,DMS-APP-19,Application Server,Document-Mgmt,Business Critical,3,Not Started,Corporate Apps,2026-11-09
+AST-1102,CRM-DB-06,Database Server,CRM-Sales,Tier 2,Wave 3,Not Started,Sales Platforms,2026-10-03
+AST-1103,PRT-SRV-06,Print Server,Print-Services,Important,W2,MIGRATED,Infrastructure,2026-10-21
+AST-1104,HR-PAY-APP-01,Application Server,HR-Payroll,Tier 1,Wave 3,Not Started,HR Systems,2026-09-19
+AST-1105,DMS-APP-21,Application Server,Document-Mgmt,Tier 3,Wave 3,Scheduled,Corporate Apps,2026-10-13
+AST-1106,IDM-APP-12,Application Server,Identity-AD,Standard,Wave 3,Scheduled,Infrastructure,2026-09-24
+AST-1107,CRM-DB-03,Database Server,CRM-Sales,Tier 3,W2,In Progress,Sales Platforms,2026-09-18
+AST-1108,EXO-BATCH-03,M365 Workload,M365-Mailboxes,Tier 1,2,Scheduled,Digital Workplace,2026-10-17
+AST-1109,PRT-SRV-17,Print Server,Print-Services,Important,Wave 4,Pending,Infrastructure,2026-10-01
+AST-1110,DMS-APP-02,Application Server,Document-Mgmt,Tier 3,1,MIGRATED,Corporate Apps,2026-09-08
+AST-1111,IDM-APP-10,Application Server,Identity-AD,Standard,3,Not Started,Infrastructure,2026-10-19
+AST-1112,DMS-APP-04,Application Server,Document-Mgmt,Standard,Wave 2,MIGRATED,Corporate Apps,2026-09-16
+AST-1113,DMS-APP-05,Application Server,Document-Mgmt,Standard,Wave 2,WIP,Corporate Apps,2026-11-04
+AST-1114,FS-MEL-03,File Server,File-Services-MEL,T2,W2,migrated,Infrastructure,2026-10-01
+AST-1115,FS-SYD-08,File Server,File-Services-SYD,Tier 3,W4,Not Started,Infrastructure,2026-10-06
+AST-1116,DMS-APP-18,Application Server,Document-Mgmt,1,Wave 3,Not Started,Corporate Apps,2026-11-21
+AST-1117,PROC-APP-13,Application Server,Procurement,Tier 3,Wave 4,Scheduled,Corporate Apps,2026-09-16
+AST-1118,DMS-APP-01,Application Server,Document-Mgmt,Tier 2,Wave 1,Complete,Corporate Apps,2026-10-05
+AST-1119,PRT-SRV-02,Print Server,Print-Services,Standard,W2,Done,Infrastructure,2026-10-25
+AST-1120,DMS-APP-03,Application Server,Document-Mgmt,Standard,1,Complete,Corporate Apps,2026-11-25
+AST-1121,PROC-APP-06,Application Server,Procurement,T3,W2,MIGRATED,Corporate Apps,2026-10-07
+AST-1122,SPO-SITE-02,M365 Workload,Intranet-SharePoint,Tier 2,Wave 1,migrated,Digital Workplace,2026-10-18
+AST-1123,FIN-DB-01,Database Server,Finance-GL,Tier 2,wave 1,MIGRATED,Finance Apps,2026-09-24
+AST-1124,CRM-DB-02,Database Server,CRM-Sales,Important,wave 1,migrated,Sales Platforms,2026-10-21
+AST-1125,PRT-SRV-08,Print Server,Print-Services,T2,Wave 2,WIP,Infrastructure,2026-09-21
+AST-1126,PRT-SRV-12,Print Server,Print-Services,Important,Wave 3,Scheduled,Infrastructure,2026-10-04
+AST-1127,SPO-SITE-06,M365 Workload,Intranet-SharePoint,Tier 3,W1,IN PROGRESS,Digital Workplace,2026-09-10
+AST-1128,FIN-APP-16,Application Server,Finance-GL,Tier 2,Wave 4,Pending,Finance Apps,2026-11-13
+AST-1129,HR-PAY-WEB-01,Application Server,HR-Payroll,T2,W3,Scheduled,HR Systems,2026-11-03
+AST-1130,DMS-APP-12,Application Server,Document-Mgmt,Standard,Wave 2,Done,Corporate Apps,2026-11-17
+AST-1131,PRT-SRV-01,Print Server,Print-Services,Tier 1,Wave 1,MIGRATED,Infrastructure,2026-09-21
+AST-1132,FIN-APP-06,Application Server,Finance-GL,Standard,wave 2,Scheduled,Finance Apps,2026-09-24
+AST-1133,PROC-APP-08,Application Server,Procurement,Tier 3,Wave 3,Pending,Corporate Apps,2026-10-04
+AST-1134,PROC-APP-11,Application Server,Procurement,T3,Wave 3,Pending,Corporate Apps,2026-11-10
+AST-1135,PROC-APP-14,Application Server,Procurement,T2,Wave 4,Pending,Corporate Apps,2026-10-03
+AST-1136,CRM-DB-04,Database Server,CRM-Sales,Tier 3,Wave 2,Not Started,Sales Platforms,2026-11-05
+AST-1137,BI-APP-02,Application Server,BI-Reporting,Tier 3,1,IN PROGRESS,Data & Analytics,2026-10-10
+AST-1138,IDM-APP-03,Application Server,Identity-AD,1,Wave 1,MIGRATED,Infrastructure,2026-10-27
+AST-1139,DMS-APP-15,Application Server,Document-Mgmt,Standard,Wave 2,Not Started,Corporate Apps,2026-10-20
+AST-1140,BI-APP-08,Application Server,BI-Reporting,Tier 2,Wave 2,Done,Data & Analytics,2026-09-05
+AST-1141,BI-APP-06,Application Server,BI-Reporting,T3,Wave 2,MIGRATED,Data & Analytics,2026-11-05
+AST-1142,FIN-DB-15,Database Server,Finance-GL,T2,3,Not Started,Finance Apps,2026-09-08
+AST-1143,CRM-APP-01,Application Server,CRM-Sales,T3,Wave 1,Complete,Sales Platforms,2026-10-08
+AST-1144,EXO-BATCH-06,M365 Workload,M365-Mailboxes,T1,Wave 2,Not Started,Digital Workplace,2026-11-27
+AST-1145,IDM-APP-11,Application Server,Identity-AD,Tier 3,Wave 3,Not Started,Infrastructure,2026-09-19
+AST-1146,FIN-DB-02,Database Server,Finance-GL,Business Critical,W2,Not Started,Finance Apps,2026-11-09
+AST-1147,EXO-BATCH-02,M365 Workload,M365-Mailboxes,Tier 3,Wave 1,MIGRATED,Digital Workplace,2026-11-10
+AST-1148,FIN-DB-11,Database Server,Finance-GL,T3,W3,Not Started,Finance Apps,2026-09-12
+AST-1149,CRM-APP-02,Application Server,CRM-Sales,T3,1,MIGRATED,Sales Platforms,2026-11-24
+AST-1150,IDM-APP-15,Application Server,Identity-AD,T3,Wave 3,Not Started,Infrastructure,2026-11-25
+AST-1151,FIN-APP-08,Application Server,Finance-GL,Tier 3,wave 2,Pending,Finance Apps,2026-10-16
+AST-1152,PROC-APP-04,Application Server,Procurement,Tier 3,Wave 1,In Progress,Corporate Apps,2026-09-15
+AST-1153,FIN-DB-08,Database Server,Finance-GL,Tier 3,wave 2,In Progress,Finance Apps,2026-11-04
+AST-1154,FS-MEL-04,File Server,File-Services-MEL,1,Wave 3,Not Started,Infrastructure,2026-10-06
+AST-1155,PROC-APP-03,Application Server,Procurement,Tier 1,Wave 1,MIGRATED,Corporate Apps,2026-11-19
+AST-1156,FIN-APP-14,Application Server,Finance-GL,Tier 3,Wave 3,Pending,Finance Apps,2026-11-21
+AST-1157,DMS-APP-20,Application Server,Document-Mgmt,Important,W3,Scheduled,Corporate Apps,2026-10-04
+AST-1158,IDM-APP-13,Application Server,Identity-AD,T1,Wave 3,Not Started,Infrastructure,2026-11-18
+AST-1159,SPO-SITE-10,M365 Workload,Intranet-SharePoint,Tier 3,3,Not Started,Digital Workplace,2026-11-02
+AST-1160,BI-APP-04,Application Server,BI-Reporting,1,W2,IN PROGRESS,Data & Analytics,2026-10-03
+AST-1161,DMS-APP-08,Application Server,Document-Mgmt,Tier 1,Wave 2,MIGRATED,Corporate Apps,2026-09-09
+AST-1162,PROC-APP-12,Application Server,Procurement,Tier 3,Wave 4,Not Started,Corporate Apps,2026-10-01
+AST-1163,FIN-DB-17,Database Server,Finance-GL,Tier 3,4,Scheduled,Finance Apps,2026-11-11
+AST-1164,FIN-DB-13,Database Server,Finance-GL,Tier 2,Wave 3,Not Started,Finance Apps,2026-10-02
+AST-1165,SPO-SITE-08,M365 Workload,Intranet-SharePoint,Tier 3,W2,Pending,Digital Workplace,2026-09-27
+AST-1166,FIN-DB-05,Database Server,Finance-GL,Business Critical,Wave 1,MIGRATED,Finance Apps,2026-09-18
+AST-1167,PROC-APP-10,Application Server,Procurement,Tier 3,Wave 3,Not Started,Corporate Apps,2026-09-07
+AST-1168,CRM-APP-10,Application Server,CRM-Sales,T2,3,Not Started,Sales Platforms,2026-11-04
+AST-1169,DMS-APP-17,Application Server,Document-Mgmt,Standard,Wave 2,Complete,Corporate Apps,2026-11-27
+AST-1170,FIN-DB-09,Database Server,Finance-GL,T3,Wave 3,Pending,Finance Apps,2026-09-20
+AST-1171,PROC-APP-01,Application Server,Procurement,T2,1,Complete,Corporate Apps,2026-10-09
+AST-1172,PRT-SRV-03,Print Server,Print-Services,Standard,Wave 4,Not Started,Infrastructure,2026-11-14
+AST-1173,CRM-APP-06,Application Server,CRM-Sales,T2,wave 2,migrated,Sales Platforms,2026-10-04
+AST-1174,DMS-APP-16,Application Server,Document-Mgmt,Tier 3,Wave 2,IN PROGRESS,Corporate Apps,2026-09-08
+AST-1175,FIN-APP-17,Application Server,Finance-GL,T2,Wave 4,Scheduled,Finance Apps,2026-11-18
+AST-1176,SPO-SITE-01,M365 Workload,Intranet-SharePoint,Important,Wave 1,migrated,Digital Workplace,2026-09-02
+AST-1177,FIN-DB-04,Database Server,Finance-GL,Tier 3,Wave 1,MIGRATED,Finance Apps,2026-09-15
+AST-1178,DMS-APP-09,Application Server,Document-Mgmt,1,Wave 2,Complete,Corporate Apps,2026-11-05
+AST-1179,DMS-APP-23,Application Server,Document-Mgmt,Tier 2,4,Not Started,Corporate Apps,2026-11-19
+AST-1180,CRM-DB-07,Database Server,CRM-Sales,T2,W4,Not Started,Sales Platforms,2026-10-17
