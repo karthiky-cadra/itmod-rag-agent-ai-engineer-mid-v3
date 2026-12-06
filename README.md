@@ -41,3 +41,31 @@ python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+
+## How to run (Northgrid Modernization Assistant)
+
+Python 3.11+ (tested on 3.13). No API key needed: without Azure variables the agent runs its
+deterministic offline path. To use Azure OpenAI, copy `.env.example` and export the variables.
+
+```bash
+pip install -r requirements.txt pytest
+python -m src.solution serve            # POST http://127.0.0.1:8000/ask  {"question": "..."}
+python -m src.solution ask "Move server FIN-DB-02 from Wave 2 to Wave 3 and raise the change request."
+python -m src.solution report           # data-quality figures behind ARTEFACT.md
+python -m pytest -q                     # unit + contract tests
+python eval/run_eval.py                 # eval harness -> eval/results.json, eval/RESULTS.md
+```
+
+Debug a response: `GET /traces/{X-Trace-Id header}` returns every step (route, premise check,
+tool calls with scores, policy gate, tokens, cost). Design: [APPROACH.md](APPROACH.md),
+[architecture](docs/architecture.svg). Data pack: `data/` (CSVs, `DATA_DICTIONARY.md`, `docs/`).
+
+| Built here | Azure counterpart |
+|---|---|
+| `AzureOpenAILLM` (REST) / `OfflineLLM` fallback | Azure OpenAI in Foundry: gpt-4o-mini router, gpt-4o planner + synthesis |
+| `corpus.HybridIndex` (BM25 + hashed vectors, RRF, filters, synonyms) | Azure AI Search hybrid query + vectorizer (text-embedding-3-small), `$filter`, synonym map, semantic ranker |
+| SQLite registers, cleaned at load | Azure SQL Database (same schema; cleaning as an ingestion job) |
+| Hand-rolled agent loop (`src/agent.py`) | Same nodes as a LangGraph / Microsoft Agent Framework graph |
+| In-process JSON-schema tools | Same schemas served by an MCP server / Foundry Agent Service tools |
+| JSON trace log + `/traces/{id}` | Application Insights via OpenTelemetry |
+| FastAPI + uvicorn | Azure Container Apps (or Azure Functions HTTP trigger) |

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#333"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#333;stroke-width:1.4}
+      .llm{fill:#e8f0fe;stroke:#3367d6;stroke-width:1.4}
+      .code{fill:#f1f8e9;stroke:#558b2f;stroke-width:1.4}
+      .data{fill:#fff8e1;stroke:#b8860b;stroke-width:1.4}
+      .t{font-weight:bold}
+      .s{font-size:11px;fill:#444}
+      line,path.e{stroke:#333;stroke-width:1.3;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1100" height="640" fill="#fafafa"/>
+  <text x="20" y="30" font-size="18" class="t">Northgrid Modernization Assistant: request flow</text>
+  <text x="20" y="50" class="s">Blue = model step (Azure OpenAI; offline deterministic fallback). Green = deterministic code. Yellow = data. Every step writes to the trace.</text>
+
+  <rect x="20" y="80" width="150" height="54" rx="6" class="box"/>
+  <text x="34" y="102" class="t">POST /ask</text>
+  <text x="34" y="120" class="s">FastAPI, threadpool</text>
+
+  <rect x="200" y="80" width="160" height="54" rx="6" class="code"/>
+  <text x="212" y="102" class="t">1. guard_input</text>
+  <text x="212" y="120" class="s">injection + bulk/PII guard</text>
+
+  <rect x="390" y="80" width="170" height="54" rx="6" class="llm"/>
+  <text x="402" y="102" class="t">2. route</text>
+  <text x="402" y="120" class="s">intent, entities, topics (JSON)</text>
+
+  <rect x="590" y="80" width="190" height="54" rx="6" class="code"/>
+  <text x="602" y="102" class="t">3. verify premises</text>
+  <text x="602" y="120" class="s">asset / workload / wave exist?</text>
+
+  <rect x="820" y="80" width="250" height="54" rx="6" class="box"/>
+  <text x="832" y="102" class="t">ABSTAINED</text>
+  <text x="832" y="120" class="s">out-of-domain, false premise, no evidence</text>
+
+  <line x1="170" y1="107" x2="198" y2="107"/>
+  <line x1="360" y1="107" x2="388" y2="107"/>
+  <line x1="560" y1="107" x2="588" y2="107"/>
+  <line x1="780" y1="107" x2="818" y2="107"/>
+
+  <!-- question branch -->
+  <text x="420" y="178" class="t">QUESTION</text>
+  <path class="e" d="M685,134 L685,160 L330,160 L330,196"/>
+  <rect x="200" y="198" width="260" height="62" rx="6" class="llm"/>
+  <text x="212" y="220" class="t">4a. plan (tool calling, max 4 rounds)</text>
+  <text x="212" y="238" class="s">model picks tools + filters; sees results</text>
+  <text x="212" y="252" class="s">budget: 8 calls, 12k tokens per request</text>
+
+  <rect x="200" y="290" width="260" height="120" rx="6" class="code"/>
+  <text x="212" y="312" class="t">Tools (in-process, JSON-schema)</text>
+  <text x="212" y="332" class="s">search_documents + metadata filters</text>
+  <text x="212" y="350" class="s">get_asset, get_workload, wave_summary</text>
+  <text x="212" y="368" class="s">open_blockers, find_tickets</text>
+  <text x="212" y="386" class="s">rows capped at 25, no PII columns,</text>
+  <text x="212" y="400" class="s">parameter-bound SQL only</text>
+  <line x1="330" y1="260" x2="330" y2="288"/>
+
+  <rect x="20" y="460" width="300" height="120" rx="6" class="data"/>
+  <text x="32" y="482" class="t">Document index (AI Search stand-in)</text>
+  <text x="32" y="502" class="s">docx/pdf/md parse, Copy-of de-dup, version resolve</text>
+  <text x="32" y="520" class="s">section chunks + metadata (kind, status, applies_to)</text>
+  <text x="32" y="538" class="s">BM25 + hashed vectors, RRF, filters, synonyms</text>
+  <text x="32" y="556" class="s">superseded drafts filtered out by default</text>
+
+  <rect x="350" y="460" width="300" height="120" rx="6" class="data"/>
+  <text x="362" y="482" class="t">Registers (SQLite, cleaned at load)</text>
+  <text x="362" y="502" class="s">assets / tickets / change_requests</text>
+  <text x="362" y="520" class="s">label maps (wave, tier, status), id-or-name refs,</text>
+  <text x="362" y="538" class="s">ticket de-dup (latest wins), DQ ledger</text>
+  <text x="362" y="556" class="s">source CSVs never edited</text>
+  <path class="e" d="M280,410 L170,458"/>
+  <path class="e" d="M380,410 L480,458"/>
+
+  <rect x="20" y="198" width="160" height="62" rx="6" class="llm"/>
+  <text x="32" y="220" class="t">5. synthesise</text>
+  <text x="32" y="238" class="s">evidence blocks only,</text>
+  <text x="32" y="252" class="s">must cite [S#]</text>
+  <path class="e" d="M200,350 L100,350 L100,262"/>
+
+  <rect x="20" y="290" width="160" height="56" rx="6" class="code"/>
+  <text x="32" y="310" class="t">grounding check</text>
+  <text x="32" y="326" class="s">ids/numbers in evidence?</text>
+  <text x="32" y="340" class="s">else deterministic answer</text>
+
+  <!-- action branch -->
+  <text x="720" y="178" class="t">ACTION</text>
+  <path class="e" d="M685,134 L685,160 L800,160 L800,196"/>
+  <rect x="690" y="198" width="230" height="62" rx="6" class="code"/>
+  <text x="702" y="220" class="t">4b. policy gate (code)</text>
+  <text x="702" y="238" class="s">tier + open blockers + live POL-CC-001</text>
+  <text x="702" y="252" class="s">text; fail-closed</text>
+
+  <rect x="690" y="290" width="180" height="62" rx="6" class="box"/>
+  <text x="702" y="312" class="t">PENDING_APPROVAL</text>
+  <text x="702" y="330" class="s">CR prepared, routed to</text>
+  <text x="702" y="344" class="s">CAB / Change Manager</text>
+
+  <rect x="890" y="290" width="180" height="62" rx="6" class="box"/>
+  <text x="902" y="312" class="t">OK (executed)</text>
+  <text x="902" y="330" class="s">Tier 3, no blockers:</text>
+  <text x="902" y="344" class="s">move + CR Implemented</text>
+  <line x1="780" y1="260" x2="780" y2="288"/>
+  <line x1="880" y1="260" x2="960" y2="288"/>
+  <path class="e" d="M780,352 L780,440 L650,500"/>
+
+  <rect x="700" y="460" width="370" height="120" rx="6" class="box"/>
+  <text x="712" y="482" class="t">6. assemble + trace</text>
+  <text x="712" y="502" class="s">status / citations / confidence set in code</text>
+  <text x="712" y="520" class="s">trace: steps, tool args, hits+scores, gate decision,</text>
+  <text x="712" y="538" class="s">tokens, est. cost; JSON log + GET /traces/{id}</text>
+  <text x="712" y="556" class="s">(Azure: Application Insights via OpenTelemetry)</text>
+</svg>
